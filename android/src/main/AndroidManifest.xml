@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- Звичайний (normal) дозвіл: видається при встановленні. -->
+  <uses-permission android:name="android.permission.FLASHLIGHT" />
+  <!-- Спалах не обовʼязковий: застосунок ставиться й на пристрої без нього. -->
+  <uses-feature
+      android:name="android.hardware.camera.flash"
+      android:required="false" />
+</manifest>
